@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Vibrant color palette design system inspired by bold color blocks */
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 0 0% 98%;
+    --foreground: 220 15% 20%;
+
+    /* Card colors */
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 20%;
+
+    /* Popover colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 20%;
+
+    /* Primary - Vibrant Blue */
+    --primary: 214 89% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 214 89% 70%;
+
+    /* Secondary - Vivid Green */
+    --secondary: 140 67% 43%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-glow: 140 67% 53%;
+
+    /* Muted colors */
+    --muted: 214 32% 95%;
+    --muted-foreground: 220 15% 40%;
+
+    /* Accent - Bright Yellow */
+    --accent: 48 97% 50%;
+    --accent-foreground: 220 15% 20%;
+    --accent-glow: 48 97% 60%;
+
+    /* Destructive - Bold Red */
+    --destructive: 4 82% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Orange accent */
+    --orange: 16 84% 55%;
+    --orange-foreground: 0 0% 100%;
+
+    /* Interactive elements */
+    --border: 214 32% 85%;
+    --input: 214 32% 90%;
+    --ring: 214 89% 60%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214, 89%, 60%) 0%, hsl(140, 67%, 43%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(48, 97%, 50%) 0%, hsl(16, 84%, 55%) 100%);
+    --gradient-rainbow: linear-gradient(90deg, hsl(214, 89%, 60%) 0%, hsl(140, 67%, 43%) 25%, hsl(48, 97%, 50%) 50%, hsl(4, 82%, 56%) 75%, hsl(16, 84%, 55%) 100%);
+
+    /* Shadows with color */
+    --shadow-primary: 0 10px 30px -10px hsl(214 89% 60% / 0.3);
+    --shadow-secondary: 0 10px 30px -10px hsl(140 67% 43% / 0.3);
+    --shadow-accent: 0 10px 30px -10px hsl(48 97% 50% / 0.3);
+    --shadow-glow: 0 0 40px hsl(214 89% 60% / 0.4);
+  }
+
+  .dark {
+    --background: 220 27% 8%;
+    --foreground: 220 14% 85%;
+    --card: 220 27% 12%;
+    --card-foreground: 220 14% 85%;
+    --popover: 220 27% 12%;
+    --popover-foreground: 220 14% 85%;
+    --primary: 214 89% 65%;
+    --primary-foreground: 220 27% 8%;
+    --primary-glow: 214 89% 75%;
+    --secondary: 140 67% 48%;
+    --secondary-foreground: 220 27% 8%;
+    --secondary-glow: 140 67% 58%;
+    --muted: 220 27% 15%;
+    --muted-foreground: 220 14% 65%;
+    --accent: 48 97% 55%;
+    --accent-foreground: 220 27% 8%;
+    --accent-glow: 48 97% 65%;
+    --destructive: 4 82% 61%;
+    --destructive-foreground: 0 0% 100%;
+    --orange: 16 84% 60%;
+    --orange-foreground: 220 27% 8%;
+    --border: 220 27% 20%;
+    --input: 220 27% 18%;
+    --ring: 214 89% 65%;
+    --gradient-primary: linear-gradient(135deg, hsl(214, 89%, 65%) 0%, hsl(140, 67%, 48%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(48, 97%, 55%) 0%, hsl(16, 84%, 60%) 100%);
+    --gradient-rainbow: linear-gradient(90deg, hsl(214, 89%, 65%) 0%, hsl(140, 67%, 48%) 25%, hsl(48, 97%, 55%) 50%, hsl(4, 82%, 61%) 75%, hsl(16, 84%, 60%) 100%);
+    --shadow-primary: 0 10px 30px -10px hsl(214 89% 65% / 0.4);
+    --shadow-secondary: 0 10px 30px -10px hsl(140 67% 48% / 0.4);
+    --shadow-accent: 0 10px 30px -10px hsl(48 97% 55% / 0.4);
+    --shadow-glow: 0 0 40px hsl(214 89% 65% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  /* Poppins headings with the rainbow gradient */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    @apply font-bold;
+    letter-spacing: -0.025em;
+    background: var(--gradient-rainbow);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: none;
+  }
+
+  h1 {
+    @apply text-5xl md:text-6xl font-black;
+    letter-spacing: -0.05em;
+  }
+
+  h2 {
+    @apply text-4xl md:text-5xl font-bold;
+  }
+
+  h3 {
+    @apply text-3xl md:text-4xl font-bold;
+  }
+
+  * {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 200ms;
+  }
+}
+
+@layer components {
+  .gradient-rainbow {
+    background: var(--gradient-rainbow);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  /* Colored-shadow cards */
+  .vibrant-card {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:scale-105;
+    box-shadow: var(--shadow-primary);
+  }
+
+  .vibrant-card:hover {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .icon-pop {
+    @apply transition-all duration-200 hover:scale-110 hover:rotate-6;
+  }
+}
