@@ -2,7 +2,7 @@
 
 **Client onboarding, branded portals and audit trails for service providers in regulated industries.**
 
-![ci](https://github.com/mkburks/enterprisepro/actions/workflows/ci.yml/badge.svg) ![React](https://img.shields.io/badge/React-18-61dafb) ![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-3ecf8e) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![ci](https://github.com/myblackguard/enterprisepro/actions/workflows/ci.yml/badge.svg) ![React](https://img.shields.io/badge/React-18-61dafb) ![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-3ecf8e) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 You run a consulting or services firm. Your clients answer to ITAR, HIPAA or ISO 9001 auditors. Onboarding them means a dozen emails, three spreadsheets and a shared drive nobody can find.
 
@@ -51,7 +51,7 @@ This repo fixes that with migration [`20261215000000_secure_client_setup.sql`](s
 **Demo only (no backend needed):**
 
 ```bash
-git clone https://github.com/mkburks/enterprisepro.git
+git clone https://github.com/myblackguard/enterprisepro.git
 cd enterprisepro
 npm install
 npm run dev          # http://localhost:8080/demo
@@ -116,7 +116,7 @@ supabase/
 ## Built by
 
 **Michael Burks Jr.** I build AI agents, Claude skills and operator dashboards for small businesses. Then I put guardrails on them.
-More work: [github.com/mkburks](https://github.com/mkburks)
+More work: [github.com/myblackguard](https://github.com/myblackguard)
 
 What's the one onboarding step your clients always get stuck on?
 
